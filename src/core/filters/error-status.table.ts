@@ -11,13 +11,12 @@ export const GENERIC_PROBLEM_CODES = {
 
 /**
  * Associe le code d'une Business Error à son statut HTTP.
- * Exemples à remplacer par les codes réels du service. Les clés sont des chaînes littérales
+ * Codes des Business Errors du service. Les clés sont des chaînes littérales
  * car `src/core` n'importe jamais `src/modules` (deps:check).
  */
 export const DOMAIN_ERROR_STATUS: Readonly<Record<string, number>> = {
-  ITEM_NOT_FOUND: 404,
-  ITEM_INVALID: 400,
-  ITEM_CONFLICT: 409,
+  FRONT_NOT_FOUND: 404,
+  FRONT_INVALID: 400,
 };
 
 export const DEFAULT_DOMAIN_ERROR_STATUS = 422;

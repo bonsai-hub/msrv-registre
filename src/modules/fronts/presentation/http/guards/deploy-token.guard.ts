@@ -5,8 +5,8 @@ import {
   UnauthorizedException,
 } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
-import { timingSafeEqual } from 'node:crypto';
 import type { Request } from 'express';
+import { timingSafeEqual } from 'node:crypto';
 
 /**
  * Protège les écritures : seul le pipeline de déploiement connaît REGISTRE_TOKEN.
