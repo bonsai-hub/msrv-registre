@@ -2,6 +2,12 @@
 
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## [0.1.1] - 2026-12-31
+
+### Modifié
+- Les migrations Prisma sont appliquées à chaque déploiement, avant le démarrage du conteneur.
+- Passerelle : chemins de vérification corrigés dans le README, redémarrage de la passerelle après un changement de configuration.
+
 ## [0.1.0] - 2026-12-31
 
 ### Ajouté

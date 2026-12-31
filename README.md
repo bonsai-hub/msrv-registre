@@ -63,7 +63,7 @@ PGUSER="$(grep '^POSTGRES_USER=' /opt/bonsai/infra-data/.env | cut -d= -f2-)"
 ```
 
 3. Lancer le déploiement (push sur `main`, ou relancer le workflow). Il écrit `.env` depuis les secrets et lance le conteneur. Les migrations sont à appliquer une fois : `docker compose exec app npx prisma migrate deploy`.
-4. Vérifier : `curl -s http://127.0.0.1:8080/registre/api/health` depuis bonsai (la passerelle doit être en place).
+4. Vérifier depuis bonsai : `curl -s http://127.0.0.1:8080/registre/health` (la passerelle retire `/registre` et ajoute `/api`). Après un changement de `infra-edge/config/nginx.conf`, redémarrer la passerelle : `docker compose restart passerelle` dans `/opt/bonsai/infra-edge`.
 
 ### Secrets GitHub du dépôt
 
