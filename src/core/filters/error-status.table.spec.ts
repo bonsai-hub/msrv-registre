@@ -38,7 +38,7 @@ describe('error-status.table', () => {
 
   it('expose tous les codes dans PROBLEM_CODES, sans doublon', () => {
     expect(PROBLEM_CODES).toEqual(
-      expect.arrayContaining(['VALIDATION_FAILED', 'ITEM_NOT_FOUND']),
+      expect.arrayContaining(['VALIDATION_FAILED', 'FRONT_NOT_FOUND']),
     );
     expect(new Set(PROBLEM_CODES).size).toBe(PROBLEM_CODES.length);
   });

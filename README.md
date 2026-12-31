@@ -15,6 +15,23 @@ Corps de `PUT` : `{ "version": "0.1.0", "entree": "https://…/remoteEntry.json"
 
 Sans jeton configuré (`REGISTRE_TOKEN`), toutes les écritures sont refusées. En production, l'application ne démarre pas sans ce jeton.
 
+## Structure du code
+
+Architecture hexagonale (monolithe modulaire, un module = un contexte) : [règles](https://github.com/bonsai-hub/docs) dans `~/.claude/instructions/back/`. Les dépendances vont toujours vers le centre.
+
+```
+src/modules/fronts/
+  domain/             entité Front, value objects, erreurs métier, ports sortants (sans framework)
+  application/        cas d'usage (ListerFronts, InscrireFront, RetirerFront), DTO d'application
+  infrastructure/     adapters sortants : Prisma (repository, mapper), horloge
+  presentation/http/  contrôleur, DTO de transport, mapper HTTP, garde de jeton
+  fronts.module.ts    câblage des ports vers leurs adapters
+src/core/             technique partagé (config, Prisma, filtres d'erreurs, santé)
+src/shared/           classes de base du domaine (DomainError)
+```
+
+`npm run deps:check` vérifie ces règles de dépendance.
+
 ## Développement
 
 ```bash
