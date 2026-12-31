@@ -1,0 +1,11 @@
+# Changelog
+
+Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
+
+## [0.1.0] - 2026-12-31
+
+### Ajouté
+- Registre des micro-frontends (ADR 0019) : liste ouverte (`GET /api/fronts`), inscription ou mise à jour (`PUT /api/fronts/:nom`), retrait (`DELETE /api/fronts/:nom`).
+- Écritures protégées par le jeton de pipeline (`REGISTRE_TOKEN`), comparé à temps constant ; refusées si le jeton n'est pas configuré.
+- Architecture hexagonale du module `fronts` (domaine, application, infrastructure, présentation).
+- Base PostgreSQL dédiée `registre`, script de provisioning idempotent.
