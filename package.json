@@ -1,6 +1,6 @@
 {
   "name": "msrv-registre",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "description": "Microservice NestJS (architecture hexagonale / DDD) de bonsai.",
   "private": true,
   "license": "UNLICENSED",
