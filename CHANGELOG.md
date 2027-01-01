@@ -2,6 +2,11 @@
 
 Format : [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 
+## [0.1.2] - 2027-01-01
+
+### Modifié
+- Le point d'entrée d'un front peut être un chemin absolu sur le site (ex. `/monitoring/remoteEntry.json`), en plus d'une URL http(s).
+
 ## [0.1.1] - 2026-12-31
 
 ### Modifié
